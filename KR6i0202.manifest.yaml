@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0202_000.yaml, hash: 'sha256:a4954c6724413c8330155080f0005c5441192c51e4063b8d622eac9fa9b62b4d'}
-  - {seq: 1, filename: KR6i0202_001.yaml, hash: 'sha256:51d3155098e32e91bf6d2d6c60ac3dd94311c89b7ec8a2ce059701dc8073c8e3'}
+  - {seq: 1, filename: KR6i0202_001.yaml, hash: 'sha256:fea20f73690a43ead8600ba5c8fc11dbf2f80706cc926e2f81d9a784fd73263c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0202_001.markers.yaml, hash: 'sha256:b836a850050e260df06dc03d014f4b47507d171184a33bb0f1af8574fa8abef3'}
+  - {seq: 0, role: markers, filename: assets/KR6i0202_000.markers.yaml, hash: 'sha256:b9d6f0135b17ff9aa680c390bd51f723351f5230d44dd385fc04086999c0d2c9'}
+  - {seq: 1, role: markers, filename: assets/KR6i0202_001.markers.yaml, hash: 'sha256:503790be233dce15f6d01f8cc83aa3c54f3d8626d7a6fb60623c717c6a6ba96f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說賢首經一卷
   type: juan
   level: 1
-hash: sha256:30be272f5738314a80fd38c3fb8658cb3e306c10db530d6464ecd1b0107d72e1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ac7edcb19bd70be71517fc8234ecc06d08a0da9e36df4627ef9509ed098d5cb1
